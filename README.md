@@ -4,7 +4,7 @@
 
 ## Проекты
 
-- [Промокоды Халвы у партнёров](https://dashagavri.github.io/research-presentations/projects/halva-partners/#1)
+- [Промокоды Халвы у партнёров](https://skbresearch.github.io/research-presentations/projects/halva-partners/#1)
 
 ## Добавление проекта
 
